@@ -3,9 +3,9 @@ numero=""
 while numero != "23":
     numero=int(input("digite o numero: "))
     if numero>23:
-        print("menos")
+        print("errado")
     elif numero<23:
-        print("mais")
+        print("errado")
     else:
         print("Acesso Liberado!!!!!!!!!!!!")
         break
