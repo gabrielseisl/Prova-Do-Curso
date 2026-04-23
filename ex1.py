@@ -1,0 +1,5 @@
+p1=(input("qual seu produto: "))
+p2=float(input("qual seu preço: "))
+q1=int(input("qual sua quantidade: "))
+e1=(p2*q1)
+print(f"Produto:{p1}/preço:{p2}/quantidade:{q1}/total em estoque:{e1}")

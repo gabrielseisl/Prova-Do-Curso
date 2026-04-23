@@ -1,0 +1,6 @@
+c1=float(input("temperatura em graus celsius: "))
+f1=float(c1*1.8+32)
+k1=float(c1+273.15)
+print(f"celsius:{c1}")
+print(f"fahrenheit:{f1}")
+print(f"kelvin:{k1}")
